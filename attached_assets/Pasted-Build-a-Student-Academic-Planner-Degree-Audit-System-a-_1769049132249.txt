@@ -1,0 +1,24 @@
+Build a "Student Academic Planner & Degree Audit System," a full-stack, comprehensive platform for university students. This system will require user accounts and will serve as a long-term planning tool for a student's entire academic career. It will allow students to log the courses they've taken, plan future semesters, and track their progress toward fulfilling their degree requirements. The system must be able to encode the complex rules of a university's degree programs and provide a clear, visual audit of a student's progress.
+
+#### System Architecture
+* **Frontend**: A highly interactive SPA with features like drag-and-drop semester planning.
+* **Backend**: A secure RESTful or GraphQL API.
+* **Database**: A relational database (e.g., PostgreSQL) to model students, courses, degree requirements, and their complex relationships.
+
+#### Core Features
+* **User Authentication & Profile**:
+    * Secure signup/login for students.
+    * A profile where a student declares their Major, Minor, and graduation year.
+* **Degree Requirement Engine**:
+    * The backend must have a way to define degree programs (e.g., B.S. in Computer Science). This includes defining core requirements, elective requirements, credit minimums, etc. (This can be hardcoded for a few sample majors).
+* **Course History & Planner**:
+    * A section for students to input all the courses they have already taken and the grades they received.
+    * A semester-by-semester planning interface where students can drag and drop courses to plan their future schedules.
+* **Automated Degree Audit**:
+    * The platform's key feature is a "Run Audit" button.
+    * This triggers a backend process that compares the student's completed and planned courses against the requirements for their declared major.
+    * The results are displayed in a clear, checklist-style report, showing which requirements have been met, which are in progress, and which are still outstanding.
+* **GPA Calculation**: The system must calculate and display the student's cumulative GPA and major-specific GPA.
+
+#### Technical Requirements
+* The backend logic for the degree audit is the most complex part of the system and must be robust and accurate.
